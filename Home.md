@@ -1,1 +1,3 @@
-Welcome to the gute wiki!
+Gute Wiki
+
+
