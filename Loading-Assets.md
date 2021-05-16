@@ -14,7 +14,7 @@ The only difference between loading with `loadSound` and `loadMusic` is how the 
 
 ## Fonts
 
-The (Font)[https://kevglass.github.io/gute/interfaces/font.html] class represents font glyph rendering. You can load a web compatible font (generally TTF) using [loadFont](https://kevglass.github.io/gute/interfaces/gamecontext.html#loadfont). This font can then be set into the graphics context with [setFont](https://kevglass.github.io/gute/interfaces/graphics.html#setfont) and used to render text. 
+The [Font](https://kevglass.github.io/gute/interfaces/font.html) class represents font glyph rendering. You can load a web compatible font (generally TTF) using [loadFont](https://kevglass.github.io/gute/interfaces/gamecontext.html#loadfont). This font can then be set into the graphics context with [setFont](https://kevglass.github.io/gute/interfaces/graphics.html#setfont) and used to render text. 
 
 Gute disables anti-aliasing of fonts wherever possible to maintain that retro pixel heavy feel.
 
