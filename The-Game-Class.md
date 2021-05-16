@@ -28,7 +28,9 @@ This will start the game loop and, assuming you've added the game canvas as desc
 `onKeyDown(context: GameContext, key: string): void`
 
 `onKeyUp(context: GameContext, key: string): void`
+
 `onMouseDown(context: GameContext, x: number, y: number): void`
+
 `onMouseUp(context: GameContext, x: number, y: number): void`
 
 These methods are called when you player taps the screen, clicks the mouse button or presses a key. The position reported on the mouse events is in the coordinate space of your canvas so you can ignore anything thats scaled it in CSS etc. Keys are generally the direct string for the key but there are a few specials that are mapped in the [Keys Utility](https://kevglass.github.io/gute/classes/keys.html)
