@@ -1,6 +1,6 @@
 # Pre-requisties
 
-* npm (and hence Node)
+* npm
 
 # Steps
 
