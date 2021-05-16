@@ -1,4 +1,4 @@
-# The basics
+# The Basics
 
 The core of Gute is based around you implementing a game class that will respond to lifecycle events and input from the player. The [gute.Game](https://kevglass.github.io/gute/interfaces/game.html) interface describes what you need to provide.
 
@@ -26,6 +26,7 @@ This will start the game loop and, assuming you've added the game canvas as desc
 # Input Events
 
 `onKeyDown(context: GameContext, key: string): void`
+
 `onKeyUp(context: GameContext, key: string): void`
 `onMouseDown(context: GameContext, x: number, y: number): void`
 `onMouseUp(context: GameContext, x: number, y: number): void`
