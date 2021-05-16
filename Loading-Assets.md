@@ -1,14 +1,14 @@
 # Loading Assets
 
-Gute supports loading assets you use in your game. Generally these should be loaded in (init)[https://kevglass.github.io/gute/interfaces/game.html#init] but nothing prevents you loading them later.
+Gute supports loading assets you use in your game. Generally these should be loaded in [init](https://kevglass.github.io/gute/interfaces/game.html#init) but nothing prevents you loading them later.
 
 ## Images
 
-The (Bitmap)[https://kevglass.github.io/gute/interfaces/bitmap.html] class represents images that are loaded. Web compatible images (PNG, JPG, GIF) can be loaded and displayed using (drawBitmap)[https://kevglass.github.io/gute/interfaces/graphics.html#drawbitmap]
+The [Bitmap](https://kevglass.github.io/gute/interfaces/bitmap.html) class represents images that are loaded. Web compatible images (PNG, JPG, GIF) can be loaded and displayed using [drawBitmap](https://kevglass.github.io/gute/interfaces/graphics.html#drawbitmap)
 
 ## Sounds
 
-The (Sound)[https://kevglass.github.io/gute/interfaces/sound.html] class represents both music and sound effects loaded into the game using (loadSound)[https://kevglass.github.io/gute/interfaces/gamecontext.html#loadsound] or (loadMusic)[https://kevglass.github.io/gute/interfaces/gamecontext.html#loadmusic]. Web compatible sound files (WAV, MP3) can be played through the [play method](https://kevglass.github.io/gute/interfaces/sound.html#play).
+The [Sound](https://kevglass.github.io/gute/interfaces/sound.html) class represents both music and sound effects loaded into the game using [loadSound](https://kevglass.github.io/gute/interfaces/gamecontext.html#loadsound) or [loadMusic](https://kevglass.github.io/gute/interfaces/gamecontext.html#loadmusic). Web compatible sound files (WAV, MP3) can be played through the [play method](https://kevglass.github.io/gute/interfaces/sound.html#play).
 
 The only difference between loading with `loadSound` and `loadMusic` is how the audio is treated when you try to play multiple buffers. If the sound is music then only one sound loaded as music will be played at a time - and it'll be looped. If you load with `loadSound` then sounds are independent and can played at the same time.
 
