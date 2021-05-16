@@ -14,7 +14,7 @@ Fill in the prompted information to initialise the package.json for the project.
 
 ## Install typescript and webpack
 
-`npm install ts-loader typescript webpack webpack-cli webpack-dev-server`
+`npm install ts-loader typescript webpack webpack-cli webpack-dev-server gute`
 
 ## Create a folder structure
 
